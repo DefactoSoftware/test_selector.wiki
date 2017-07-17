@@ -41,9 +41,9 @@ These examples have the same result:
 <a href="#" test-selector="<%= test_selector("foo") %> test-value="bar">
 ```
 
-Usage in HTML helpers:
+Use with Phoenix HTML helpers:
 
-```eex
+```ex
 link to: "#",
      test_selector: test_selector("foo"),
      test_value: "bar"
