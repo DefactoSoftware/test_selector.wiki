@@ -6,7 +6,7 @@ import TestSelector.TestHelpers
 
 #### find_test_element()
 
-These helpers work similar as [`find_element`](https://hexdocs.pm/hound/Hound.Helpers.Page.html#find_element/3) in that they return a [`Hound.Element`](https://hexdocs.pm/hound/Hound.Element.html).  
+These helpers work similar as [`find_element/3`](https://hexdocs.pm/hound/Hound.Helpers.Page.html#find_element/3) in that they return a [`Hound.Element`](https://hexdocs.pm/hound/Hound.Element.html).  
 You need to provide (or pipe) a View or Cell, with an optional `name` and `value`.
 
 ```ex
