@@ -36,7 +36,10 @@ assert find_test_element(UserListCell, "user", user.id)
 
 find_test_element(UserView, "add-user-link")
 |> click()
+```
 
-test_element_value(user_element) == to_string(user.id)
-test_element_value?(user_element, user.id)
+```ex
+element = find_element(:id, "example")
+assert test_element_value(element) == to_string("value")
+assert test_element_value?(element, "value")
 ```
